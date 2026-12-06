@@ -1,0 +1,8 @@
+# Synthetic failing and warning RFC 9557 IXDTF examples
+2022-07-08T00:14:07+00:00[!Europe/London]
+2022-07-08T00:14:07+01:00[!Europe/Paris]
+2022-07-08T00:14:07+01:00[Europe/Paris]
+2022-07-08T00:14:07Z[!knort=blargel]
+2022-07-08T00:14:07Z[u-ca=chinese][!u-ca=japanese]
+1996-12-19T16:39:57-08:00[_foo=bar]
+2022-07-08T00:14:07Z[Europe/..]
