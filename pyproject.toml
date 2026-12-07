@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ixdtf-timestamp-check"
+version = "0.1.0"
+requires-python = ">=3.9"
+dependencies = []
+license = "MIT"
+description = "Offline RFC 9557 IXDTF and RFC 3339 timestamp validator, critical-tag checker, and zoneinfo offset auditor."
+keywords = ["rfc9557", "ixdtf", "rfc3339", "timestamp", "timezone", "zoneinfo", "validator", "cli"]
+
+[project.scripts]
+ixdtf-timestamp-check = "ixdtf_timestamp_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/ixdtf-timestamp-check"
+Repository = "https://github.com/bde-labs/ixdtf-timestamp-check"
+Issues = "https://github.com/bde-labs/ixdtf-timestamp-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["ixdtf_timestamp_check*"]

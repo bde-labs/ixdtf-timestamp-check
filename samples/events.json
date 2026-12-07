@@ -1,0 +1,13 @@
+{
+  "created_at": "2022-07-08T00:14:07Z[!Europe/London][u-ca=gregory]",
+  "events": [
+    {
+      "name": "summer-london",
+      "scheduled_at": "2022-07-08T01:14:07+01:00[Europe/London]"
+    },
+    {
+      "name": "winter-los-angeles",
+      "scheduled_at": "1996-12-19T16:39:57-08:00[America/Los_Angeles][u-ca=hebrew]"
+    }
+  ]
+}
