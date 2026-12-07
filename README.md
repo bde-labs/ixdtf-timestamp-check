@@ -1,4 +1,4 @@
-# IXDTF timestamp check
+# ixdtf-timestamp-check
 
 Check RFC 9557 and RFC 3339 timestamps, suffix tags, and time zone offsets offline.
 
@@ -84,3 +84,5 @@ Time zone results depend on the installed system time zone database. The tool do
 ## Contributing
 
 Issues, fixtures, and pull requests are welcome. Run `bash check` before submitting changes.
+
+Report bugs or request checks at https://github.com/bde-labs/ixdtf-timestamp-check/issues. Ask questions and share fixtures at https://github.com/bde-labs/ixdtf-timestamp-check/discussions.
